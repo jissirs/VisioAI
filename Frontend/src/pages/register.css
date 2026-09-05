@@ -1,0 +1,14 @@
+.auth-page h1 {
+  text-align: center;
+  margin-bottom: 8px;
+}
+.auth-page p {
+  text-align: center;
+  font-size: 14px;
+  color: var(--muted);
+}
+.input-error {
+  color: var(--danger, #ef4444);
+  border-color: var(--danger, #ef4444);
+  background: rgba(239, 68, 68, 0.08);
+}

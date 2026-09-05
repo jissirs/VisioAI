@@ -1,0 +1,20 @@
+# Battery electrode coating defect detection — YOLO dataset config
+#
+# Source: Kaggle "Battery Electrode Coating Defect Dataset" (CC0-1.0)
+# https://www.kaggle.com/datasets/vigneshirtt/li-ion-battery-coating-defect-dataset
+#
+# Only the 581/2227 images that actually have bounding-box annotations were
+# used (the rest have classification labels but no detection boxes, so
+# including them as "no object" background would have been guessing, not
+# real data). Class names are inferred, not stated by the dataset itself —
+# verified by cross-referencing which classification label always co-occurs
+# with each detection class id (see conversation notes): class 0 always
+# co-occurs with Pinhole=1, class 1 always co-occurs with unclassified=1.
+
+path: dataset
+train: images/train
+val: images/val
+
+names:
+  0: PINHOLE
+  1: UNCLASSIFIED
